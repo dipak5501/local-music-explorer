@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Music Explorer
 
-Integrate real-time event updates and user reviews to improve the discoverability of local music venues, concerts, and events. Implement a notification system for upcoming shows based on user preferences. Add a feature to filter events by genre and distance from user location.
+By leveraging public trend signals, the Local Music Explorer can offer more relevant and up-to-date information on local music venues, concerts, and events. This will help users discover new experiences closer to their location.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
