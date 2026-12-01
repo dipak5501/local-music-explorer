@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance Local Music Explorer
+**Latest:** Enhance Local Music Explorer with Public Trend Signals
 
-Integrate real-time event updates and user reviews to provide a more engaging experience, and incorporate location-based notifications for upcoming concerts. Implement AI-driven recommendations based on users' past preferences to personalize their music venue exploration.
+By integrating public trend signals, the Local Music Explorer can offer more relevant and timely recommendations for local music venues, concerts, and events. This will enhance user engagement and satisfaction.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
