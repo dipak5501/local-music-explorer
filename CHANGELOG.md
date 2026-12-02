@@ -5579,3 +5579,21 @@ Signals:
 - EL4CTEO/fast-anything
 - QuixiAI/nvdriver
 - ProjectLeonida/mandy
+
+## 2026-12-02 — web-learn-2026-12-02T22
+
+Enhance Local Music Explorer with Public Trend Signals
+
+By integrating public trend signals, the Local Music Explorer can provide more relevant and timely information about local music venues, concerts, and events. This will help users discover new music experiences in their area more effectively.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi
+- QuixiAI/nvdriver
+- EL4CTEO/fast-anything
+- ProjectLeonida/mandy
