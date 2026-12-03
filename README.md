@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Music Explorer
 
-By integrating real-time event data and user feedback, Local Music Explorer can offer more accurate and personalized recommendations for local music venues and concerts. Implementing a chatbot feature using AI will also improve user engagement and interaction within the app.
+By integrating real-time event data and user feedback, the Local Music Explorer can offer more accurate and personalized recommendations for local music venues, concerts, and events. Implementing a feature to allow users to share their experiences will also boost community engagement.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
