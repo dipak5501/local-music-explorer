@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-04T11:50:33.804Z",
+  "updatedAt": "2026-12-04T14:57:47.639Z",
   "app": "Local Music Explorer",
-  "headline": "Enhance Local Music Explorer",
-  "summary": "By integrating real-time venue availability and event updates, improving user interface for better navigation, and adding personalized recommendations based on user preferences, the Local Music Explorer can significantly enhance user experience and engagement.",
+  "headline": "Update Local Music Explorer with Post-Quantum Security",
+  "summary": "Enhance Local Music Explorer's security by integrating post-quantum cryptographic protocols, ensuring user data protection against future quantum computing threats. Optimize the app’s performance and user experience using MiniMax-M4 for improved multimodal content delivery and event discovery features.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -10,40 +10,40 @@
   ],
   "signals": [
     {
-      "source": "github_search",
-      "title": "4lwayz/portwatch-vi",
-      "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 8399
+      "source": "hackernews",
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "score": 965
     },
     {
-      "source": "github_search",
-      "title": "wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
-      "score": 6577
+      "source": "hackernews",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "score": 883
     },
     {
-      "source": "github_search",
-      "title": "nvdriver/nvdriver",
-      "url": "https://github.com/nvdriver/nvdriver",
-      "score": 6488
+      "source": "hackernews",
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "score": 834
     },
     {
-      "source": "github_search",
-      "title": "EL4CTEO/fast-anything",
-      "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 6228
+      "source": "hackernews",
+      "title": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "score": 739
     },
     {
-      "source": "github_search",
-      "title": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 5684
+      "source": "hackernews",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "score": 722
     },
     {
-      "source": "github_search",
-      "title": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "score": 5373
+      "source": "hackernews",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "score": 537
     }
   ]
 }
