@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Update Local Music Explorer with Post-Quantum Security
+**Latest:** Enhance Local Music Explorer with Security, Privacy, and User Experience Improvements
 
-Enhance Local Music Explorer's security by integrating post-quantum cryptographic protocols, ensuring user data protection against future quantum computing threats. Optimize the app’s performance and user experience using MiniMax-M4 for improved multimodal content delivery and event discovery features.
+To improve the security, privacy, and user experience of Local Music Explorer, focus on implementing HTTPS for secure connections, enhancing data protection through privacy policies, and optimizing content delivery to reduce load times.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
