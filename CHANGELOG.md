@@ -6119,3 +6119,21 @@ Signals:
 - alesha-pro/llm.asm
 - nexu-io/opengame
 - Reukix/Reloc
+
+## 2026-12-06 — web-learn-2026-12-06T19
+
+Enhance Local Music Explorer
+
+By integrating public trend signals, the Local Music Explorer can offer more accurate and relevant event recommendations to users. This will improve user engagement and satisfaction by providing a richer music discovery experience.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
+- gamingwithhomie/larp
