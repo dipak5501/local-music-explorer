@@ -6047,3 +6047,21 @@ Signals:
 - alesha-pro/llm.asm
 - nexu-io/opengame
 - Reukix/Reloc
+
+## 2026-12-06 — web-learn-2026-12-06T07
+
+Enhance Local Music Explorer
+
+Improve the user experience of Local Music Explorer by integrating real-time event updates, adding a map view for venue locations, and implementing a recommendation system based on user preferences.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
+- Reukix/Reloc
