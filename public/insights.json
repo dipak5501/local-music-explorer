@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-07T17:46:23.485Z",
+  "updatedAt": "2026-12-07T20:53:08.582Z",
   "app": "Local Music Explorer",
   "headline": "Enhance Local Music Explorer",
-  "summary": "By integrating real-time event data and user reviews, the app can provide a more accurate and engaging experience for music enthusiasts. Adding personalized recommendations based on users' past interests will further enhance user satisfaction.",
+  "summary": "Improve the user experience of local-music by integrating real-time event updates and venue information, enhancing search filters for genre and distance, and adding social features to share events with friends.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 12467
+      "score": 12564
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 8572
+      "score": 8938
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7523
+      "score": 7547
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6543
+      "score": 6555
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 6021
+      "score": 6031
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 5046
+      "score": 5050
     }
   ]
 }
