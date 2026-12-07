@@ -6191,3 +6191,21 @@ Signals:
 - larpcity/larp
 - alesha-pro/llm.asm
 - nexu-io/opengame
+
+## 2026-12-07 — web-learn-2026-12-07T08
+
+Enhance Local Music Explorer
+
+Improve the user experience of Local Music Explorer by integrating real-time event updates, enhancing venue details, and adding interactive maps for better navigation.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- larpcity/larp
+- alesha-pro/llm.asm
+- nexu-io/opengame
