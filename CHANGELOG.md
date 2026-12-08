@@ -6389,3 +6389,21 @@ Signals:
 - nvdriver/nvdriver
 - alesha-pro/llm.asm
 - nexu-io/opengame
+
+## 2026-12-08 — web-learn-2026-12-08T18
+
+Enhance Local Music Explorer
+
+To improve the user experience of Local Music Explorer, focus on integrating real-time event updates and venue information, implementing a personalized recommendation system based on user preferences, and adding social sharing features to increase community engagement.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
