@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-08T03:07:26.402Z",
-  "featureId": "web-learn-2026-12-08T03",
+  "at": "2026-12-08T06:14:18.548Z",
+  "featureId": "web-learn-2026-12-08T06",
   "slug": "local-music",
   "idea": {
     "headline": "Enhance Local Music Explorer",
-    "summary": "Integrate real-time event updates and user reviews to improve the discovery experience for local music venues. Implement a recommendation system based on user preferences to personalize content. Add a feature to filter events by genre, artist popularity, or distance from user location.",
+    "summary": "Integrate real-time event updates and user reviews to improve the discovery experience. Implement a geolocation feature for personalized venue recommendations based on proximity. Add social sharing options to facilitate easy promotion of events among friends.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 12882
+      "score": 13069
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 9561
+      "score": 9870
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7591
+      "score": 7621
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6591
+      "score": 6610
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 6065
+      "score": 6102
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 5150
+      "score": 5217
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 5065
+      "score": 5078
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 4963
+      "score": 4970
     },
     {
       "source": "github_search",
       "title": "baidu/Unlimited-SVG",
       "url": "https://github.com/baidu/Unlimited-SVG",
-      "score": 3885
+      "score": 3936
     },
     {
       "source": "github_search",
       "title": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
-      "score": 3018
+      "score": 3052
     },
     {
       "source": "github_search",
       "title": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "score": 3012
+      "score": 3050
     },
     {
       "source": "github_search",
-      "title": "beautifulrem/tdl-next",
-      "url": "https://github.com/beautifulrem/tdl-next",
-      "score": 2631
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "score": 2801
     }
   ]
 }
