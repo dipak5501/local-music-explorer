@@ -6641,3 +6641,21 @@ Signals:
 - nvdriver/nvdriver
 - mxhm11cr/WSM
 - HKUDS/Game-Anything
+
+## 2026-12-10 — web-learn-2026-12-10T14
+
+Enhance Local Music Explorer
+
+Improve the user experience of Local Music Explorer by integrating real-time event updates and venue ratings, enhancing search filters for better location-based searches, and adding social features to share events with friends.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- mxhm11cr/WSM
+- HKUDS/Game-Anything
