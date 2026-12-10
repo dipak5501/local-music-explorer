@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Music Explorer
 
-Improve the user experience of local-music by integrating real-time event updates and venue ratings, adding social sharing features, and implementing a personalized recommendation system based on user preferences.
+Improve the user experience of Local Music Explorer by integrating real-time event updates, adding social sharing features, and implementing a personalized recommendation system based on user preferences.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
