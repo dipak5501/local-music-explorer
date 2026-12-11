@@ -6731,3 +6731,21 @@ Signals:
 - mxhm11cr/WSM
 - HKUDS/Game-Anything
 - tiann/iDroid
+
+## 2026-12-11 — web-learn-2026-12-11T05
+
+Enhance Local Music Explorer
+
+Improve the Local Music Explorer by integrating real-time event updates and user reviews to provide a more engaging experience, and optimize venue maps for better navigation.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- mxhm11cr/WSM
+- HKUDS/Game-Anything
+- tiann/iDroid
