@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-11T15:09:03.365Z",
+  "updatedAt": "2026-12-11T18:15:27.633Z",
   "app": "Local Music Explorer",
   "headline": "Enhance Local Music Explorer",
-  "summary": "Improve the Local Music Explorer by integrating real-time event updates and user reviews to enhance user experience, and adding a feature for personalized music venue recommendations based on user preferences.",
+  "summary": "Improve the user experience of Local Music Explorer by integrating real-time event updates and personalized recommendations based on user preferences, enhancing venue details with virtual tours or 360-degree views, and adding a feature to book tickets directly from within the app.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 18153
+      "score": 18288
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 15939
+      "score": 15993
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 7146
+      "score": 7596
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7059
+      "score": 7075
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 6130
+      "score": 6181
     },
     {
       "source": "github_search",
-      "title": "RitOnchain/awesome-claude-trading",
-      "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4307
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 4492
     }
   ]
 }
