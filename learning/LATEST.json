@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-11T05:48:09.495Z",
-  "featureId": "web-learn-2026-12-11T05",
+  "at": "2026-12-11T08:55:05.666Z",
+  "featureId": "web-learn-2026-12-11T08",
   "slug": "local-music",
   "idea": {
     "headline": "Enhance Local Music Explorer",
-    "summary": "Improve the Local Music Explorer by integrating real-time event updates and user reviews to provide a more engaging experience, and optimize venue maps for better navigation.",
+    "summary": "Improve the Local Music Explorer app by integrating real-time event updates and user reviews, enhancing venue details with multimedia content, and adding a personalized recommendation system based on user preferences.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 17676
+      "score": 17826
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 15712
+      "score": 15781
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 6991
-    },
-    {
-      "source": "github_search",
-      "title": "HKUDS/Game-Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 5920
+      "score": 7014
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 5537
+      "score": 6092
+    },
+    {
+      "source": "github_search",
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "score": 5994
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4236
-    },
-    {
-      "source": "github_search",
-      "title": "openai/mcpfs",
-      "url": "https://github.com/openai/mcpfs",
-      "score": 3712
+      "score": 4259
     },
     {
       "source": "github_search",
       "title": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "score": 3690
+      "score": 3732
+    },
+    {
+      "source": "github_search",
+      "title": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "score": 3731
     },
     {
       "source": "github_search",
       "title": "51bodila/quant-trading-math",
       "url": "https://github.com/51bodila/quant-trading-math",
-      "score": 3080
-    },
-    {
-      "source": "github_search",
-      "title": "ibelick/skills",
-      "url": "https://github.com/ibelick/skills",
-      "score": 2994
+      "score": 3102
     },
     {
       "source": "github_search",
       "title": "Covex-Code/covex-neuron",
       "url": "https://github.com/Covex-Code/covex-neuron",
-      "score": 2967
+      "score": 3010
+    },
+    {
+      "source": "github_search",
+      "title": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "score": 3004
     },
     {
       "source": "github_search",
       "title": "MiniMax-AI/MFlashKV",
       "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "score": 2907
+      "score": 2932
     }
   ]
 }
