@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-13T04:33:05.289Z",
+  "updatedAt": "2026-12-13T07:40:23.516Z",
   "app": "Local Music Explorer",
   "headline": "Enhance Local Music Explorer",
-  "summary": "Improve the user experience of local-music by integrating real-time event updates and venue ratings, enhancing search functionality with AI recommendations, and adding a social feature to share experiences.",
+  "summary": "Integrate real-time event updates and user reviews to improve the discovery experience, and leverage location-based services for personalized recommendations.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 20309
+      "score": 21025
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 16518
+      "score": 16553
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 10327
+      "score": 10563
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7230
+      "score": 7246
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 6591
+      "score": 6663
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 6167
+      "score": 6442
     }
   ]
 }
