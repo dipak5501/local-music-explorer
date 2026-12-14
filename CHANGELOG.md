@@ -7181,3 +7181,21 @@ Signals:
 - tiann/iDroid
 - skuza-oss/vodka
 - mxhm11cr/WSM
+
+## 2026-12-14 — web-learn-2026-12-14T11
+
+Enhance Local Music Explorer
+
+Improve the user experience of Local Music Explorer by integrating real-time event updates, adding a feature to filter events based on crowd size, and implementing a recommendation system based on user preferences.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- tiann/iDroid
+- skuza-oss/vodka
+- mxhm11cr/WSM
