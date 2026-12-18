@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Music Explorer with Public Trend Signals
 
-By integrating public trend signals, the Local Music Explorer can provide more accurate and timely recommendations for local music venues, concerts, and events. This will enhance user engagement and satisfaction.
+By integrating public trend signals, the Local Music Explorer can provide more accurate and timely recommendations for local music venues, concerts, and events. This will help users discover new experiences closer to their location.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
