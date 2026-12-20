@@ -7973,3 +7973,21 @@ Signals:
 - tiann/iDroid
 - 51bodila/all-uncensored-ai
 - saadkamal/opensky
+
+## 2026-12-20 — web-learn-2026-12-20T05
+
+Enhance Local Music Explorer with Public Trend Signals
+
+By integrating public trend signals, the Local Music Explorer can provide more accurate and relevant local music venue recommendations, concert schedules, and event listings to users. This will enhance user engagement and satisfaction.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- tiann/iDroid
+- 51bodila/all-uncensored-ai
+- saadkamal/opensky
