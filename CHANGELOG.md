@@ -8045,3 +8045,21 @@ Signals:
 - tiann/iDroid
 - the-shop/mitnc
 - 51bodila/all-uncensored-ai
+
+## 2026-12-20 — web-learn-2026-12-20T17
+
+Enhance Local Music Explorer
+
+By integrating public trend signals, the Local Music Explorer can provide more accurate and relevant recommendations for local music venues and events. This will help users discover new favorites and plan their entertainment activities better.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- tiann/iDroid
+- the-shop/mitnc
+- 51bodila/all-uncensored-ai
