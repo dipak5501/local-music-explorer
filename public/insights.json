@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T06:23:41.476Z",
+  "updatedAt": "2026-12-21T09:32:03.335Z",
   "app": "Local Music Explorer",
-  "headline": "Enhance Local Music Explorer with Public Trend Signals",
-  "summary": "Integrate real-time concert and event data to provide users with up-to-date information, incorporate user-generated content for community engagement, and leverage AI recommendations based on past preferences to personalize the music venue experience.",
+  "headline": "Enhance Local Music Explorer with AI Trends",
+  "summary": "Integrate AI-driven recommendations and real-time event updates to provide users with a more personalized and dynamic music exploration experience. Leverage natural language processing for better venue descriptions and user feedback analysis.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 36786
+      "score": 37214
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 26824
+      "score": 27489
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 17827
+      "score": 17953
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 15106
-    },
-    {
-      "source": "github_search",
-      "title": "51bodila/all-uncensored-ai",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 8282
+      "score": 16644
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 8060
+      "score": 8393
+    },
+    {
+      "source": "github_search",
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 8298
     }
   ]
 }
