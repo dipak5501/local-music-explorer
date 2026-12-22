@@ -8261,3 +8261,21 @@ Signals:
 - the-shop/mitnc
 - tiann/iDroid
 - jonathanmuller/NoModem
+
+## 2026-12-22 — web-learn-2026-12-22T07
+
+Enhance Local Music Explorer with AI Trends
+
+Integrate advanced AI features to improve user experience and venue recommendations in the Local Music Explorer app, making it more engaging and useful for music enthusiasts.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- the-shop/mitnc
+- tiann/iDroid
+- jonathanmuller/NoModem
