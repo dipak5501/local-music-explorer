@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Music Explorer with AI Trends
 
-Integrate advanced AI features to improve user experience and venue recommendations in the Local Music Explorer app, making it more engaging and useful for music enthusiasts.
+Integrate AI-driven recommendations and real-time event updates to improve user engagement, and leverage natural language processing for better search functionalities.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
