@@ -9395,3 +9395,21 @@ Signals:
 - fursonek/smooth
 - jonathanmuller/NoModem
 - yetone/alma
+
+## 2026-12-30 — web-learn-2026-12-30T13
+
+Enhance Local Music Explorer
+
+Improve the user experience of Local Music Explorer by integrating real-time event updates and venue information, adding interactive maps for location-based searches, and incorporating social media integrations to show user-generated content.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- anthropics/rattle
+- the-shop/mitnc
+- fursonek/smooth
+- jonathanmuller/NoModem
+- yetone/alma
