@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Music Explorer
 
-By integrating public trend signals, the Local Music Explorer can offer more accurate and relevant music venue recommendations. This will help users discover new events and concerts in their area more easily.
+Integrate real-time event updates and user reviews to improve the discovery experience, and optimize the app for faster loading times to ensure a smoother browsing experience.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
