@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance Local Music Explorer with Trend Signals
+**Latest:** Enhance Local Music Explorer
 
-By integrating smooth user interfaces from fursonek/smooth and anomalyco/bloodshot, and leveraging context-based recommendations from context-dot-dev/blood-browser, the Local Music Explorer can offer a more engaging and personalized experience for users discovering local music venues and events.
+Integrate real-time event updates and user-generated content to boost discovery. Implement a responsive design for better mobile usability. Add personalized recommendations based on user preferences.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
