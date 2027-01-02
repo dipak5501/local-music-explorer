@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Music Explorer
 
-Integrate real-time event updates and user-generated content to boost discovery. Implement a responsive design for better mobile usability. Add personalized recommendations based on user preferences.
+Integrate advanced filtering options and real-time event updates to improve user experience. Implement a recommendation system based on user preferences for personalized suggestions. Utilize location-based services for seamless venue discovery.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
